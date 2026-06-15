@@ -1,5 +1,5 @@
 console.log('Oh, Really?');
-alert('Flash warning?');
+alert('Flash warning???');
 
 const button = document.getElementById('button');
 const card = document.querySelector('.card');
