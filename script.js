@@ -1,3 +1,6 @@
+console.log('Oh, Really?');
+alert('Flash warning :0');
+
 const button = document.getElementById('button');
 const card = document.querySelector('.card');
 
